@@ -1,0 +1,27 @@
+{
+  "name": "proyectos_sistemas",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Crisuxz/Crisuxz.github.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Crisuxz/Crisuxz.github.io/issues"
+  },
+  "homepage": "https://github.com/Crisuxz/Crisuxz.github.io#readme",
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mysql2": "^3.14.4",
+    "path": "^0.12.7"
+  }
+}
